@@ -1,6 +1,5 @@
-from .compiled import mwe_linalg_c
-
-from .main import say_hello
+from .main import linsolve
 
 
-__all__ = ["mwe_linalg_c", "say_hello"]
+__all__ = ["linsolve"]
+
